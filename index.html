@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>サントミューゼ 施設案内！！</title>
+    <script src="/coi-serviceworker.js"></script>
+    <link rel="stylesheet" href="./src/style.css">
+    <!-- <script type="module" src="/src/main.js"></script> -->
+    <script type="module" src="/src/test.js"></script>
+    <script type="module" src="/src/ui.js"></script>
+  </head>
+  <body>
+    <div id="app" class="layout hide-left hide-bottom">
+      <aside id="panel-left" class="panel panel-left">
+        <header>
+          <h2>部屋の詳細</h2>
+        </header>
+        <div id="room-detail" class="content">
+          部屋を選択するとここに詳細が表示されます。
+        </div>
+      </aside>
+
+      <main id="viewer" class="viewer">
+        <canvas id="three-canvas"></canvas>
+
+        <!-- 開閉用トグル -->
+        <button id="btn-left"   class="edge-toggle left"  aria-label="左パネルの開閉">詳細を見る</button>
+        <button id="btn-bottom"   class="edge-toggle bottom"  aria-label="下パネルの開閉">部屋を選択する</button>
+      </main>
+
+      <section id="panel-bottom" class="panel panel-bottom">
+        <header class="bottom-header">
+          <span>部屋を選択</span>
+          <div id="category-bar" class="category-bar">
+            <button class="cat-btn active" data-cat="ALL">全部屋</button>
+            <button class="cat-btn" data-cat="ホール">ホール</button>
+            <button class="cat-btn" data-cat="スタジオ">スタジオ</button>
+            <button class="cat-btn" data-cat="アトリエ">アトリエ</button>
+            <button class="cat-btn" data-cat="ショップ">ショップ</button>
+            <button class="cat-btn" data-cat="広場">広場</button>
+            <button class="cat-btn" data-cat="展示室">展示室</button>
+            <button class="cat-btn" data-cat="その他">その他</button>
+          </div>
+        </header>
+        <div id="room-list" class="room-list">
+          <!-- JSで項目を追加 -->
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
