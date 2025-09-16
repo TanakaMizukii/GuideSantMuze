@@ -2,6 +2,8 @@ import * as THREE from 'three';
 import * as GaussianSplats3D from '@mkkellogg/gaussian-splats-3d';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { makeDetailInfo } from './ui';
+
+
 const root = document.getElementById('viewer');
 // 自前の renderer / camera
 const renderer = new THREE.WebGLRenderer({
@@ -184,7 +186,6 @@ export function clearGuide(){
     lastGuide = null;
 };
 
-// test.js の末尾あたりに追記
 const app = document.getElementById('app');
 let resizeRAF = null;
 

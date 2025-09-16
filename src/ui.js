@@ -13,15 +13,17 @@ let bottomOpen = false;
 leftBtn.addEventListener('click', () => {
     leftOpen = !leftOpen;
     appEl.classList.toggle('hide-left', !leftOpen);
-    // 視覚フィードバック（記号を切替）
-    leftBtn.textContent = leftOpen ? '施設を見る' : '施設詳細を見る';
-});
-bottomBtn.addEventListener('click', () => {
     bottomOpen = !bottomOpen;
     appEl.classList.toggle('hide-bottom', !bottomOpen);
     // 視覚フィードバック（記号を切替）
-    bottomBtn.textContent = bottomOpen ? '部屋を選択する' : '施設を見る';
+    leftBtn.textContent = leftOpen ? '施設を見る' : '詳細を見る';
 });
+// bottomBtn.addEventListener('click', () => {
+//     bottomOpen = !bottomOpen;
+//     appEl.classList.toggle('hide-bottom', !bottomOpen);
+//     // 視覚フィードバック（記号を切替）
+//     bottomBtn.textContent = bottomOpen ? '部屋を選択する' : '施設を見る';
+// });
 
 const listEl   = document.getElementById('room-list');
 const detailEl = document.getElementById('room-detail');
